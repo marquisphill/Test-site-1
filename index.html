@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pell's Edge Works | Knife &amp; Tool Sharpening in Harlow Creek</title>
+  <meta name="description" content="Hand sharpening for kitchen knives, scissors and garden tools. Drop off Tuesday, pick up Friday.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#22262b;--slate:#38424c;--rust:#c25a2c;--rust-dk:#9c4520;--paper:#f6f1e7;--card:#fffdf8;--line:#ddd3c1}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Karla,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper)}
+    h1,h2,h3{font-family:Bitter,Georgia,serif;line-height:1.2;margin:0 0 .5em}
+    a{color:var(--rust-dk)}
+    img{max-width:100%}
+    .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+    header.top{background:var(--slate);color:#fff;position:sticky;top:0;z-index:10}
+    header.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;flex-wrap:wrap}
+    .logo{font-family:Bitter,serif;font-weight:700;font-size:1.3rem;color:#fff;text-decoration:none;letter-spacing:.3px}
+    .logo span{color:#f0a37c}
+    .menu-btn{display:none;background:none;border:2px solid #ffffff55;color:#fff;font-size:1.4rem;line-height:1;padding:6px 11px;border-radius:6px;cursor:pointer}
+    nav ul{list-style:none;margin:0;padding:0;display:flex;gap:6px}
+    nav a{color:#e9e4da;text-decoration:none;padding:8px 14px;border-radius:5px;display:block;font-weight:600}
+    nav a:hover,nav a[aria-current]{background:#ffffff1a;color:#fff}
+    nav a.cta{background:var(--rust);color:#fff}
+    nav a.cta:hover{background:var(--rust-dk)}
+    @media (max-width:720px){
+      .menu-btn{display:block}
+      nav{width:100%;display:none;padding:0 0 14px}
+      nav.open{display:block}
+      nav ul{flex-direction:column;gap:2px}
+      nav a{padding:12px 10px;border-top:1px solid #ffffff1f;border-radius:0}
+      nav a.cta{border-radius:5px;margin-top:8px;text-align:center}
+    }
+    .btn{display:inline-block;background:var(--rust);color:#fff;text-decoration:none;padding:12px 22px;border-radius:6px;font-weight:600;border:0;font-size:1rem;cursor:pointer;font-family:inherit}
+    .btn:hover{background:var(--rust-dk)}
+    .btn.ghost{background:transparent;border:2px solid currentColor;color:var(--slate)}
+    section{padding:56px 0}
+    .eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.78rem;font-weight:600;color:var(--rust-dk);margin:0 0 6px}
+    footer{background:var(--ink);color:#b9b4ab;font-size:.92rem;padding:34px 0}
+    footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+    footer a{color:#e9e4da}
+    footer p{margin:.2em 0}
+    .hero{background:linear-gradient(120deg,#2d353d 0%,#38424c 60%,#4a3b33 100%);color:#fff;padding:80px 0 72px}
+    .hero h1{font-size:clamp(2rem,5vw,3.2rem);max-width:15ch}
+    .hero p{max-width:52ch;color:#e3ddd2;font-size:1.1rem}
+    .hero .btn.ghost{color:#fff;margin-left:10px}
+    .hero .badge{display:inline-block;background:#ffffff14;border:1px solid #ffffff30;border-radius:30px;padding:4px 14px;font-size:.85rem;margin-bottom:18px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:20px}
+    .steps div{border-left:3px solid var(--rust);padding-left:16px}
+    .steps b{font-family:Bitter,serif;font-size:1.6rem;color:var(--rust)}
+    #prices{background:#efe7d8;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:26px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px;display:flex;flex-direction:column}
+    .card.pop{border:2px solid var(--rust);position:relative}
+    .card.pop::before{content:"Most booked";position:absolute;top:-12px;left:20px;background:var(--rust);color:#fff;font-size:.75rem;font-weight:600;padding:2px 10px;border-radius:20px}
+    .card .price{font-family:Bitter,serif;font-size:2rem;color:var(--slate);margin:4px 0}
+    .card .price small{font-size:.9rem;color:#777;font-family:Karla,sans-serif}
+    .card ul{padding-left:18px;margin:8px 0 18px;flex:1}
+    .card li{margin-bottom:4px}
+    .note{font-size:.9rem;color:#6b645a;margin-top:18px}
+    .faq{max-width:760px}
+    details{background:var(--card);border:1px solid var(--line);border-radius:8px;margin-bottom:10px}
+    summary{cursor:pointer;padding:16px 46px 16px 18px;font-weight:600;list-style:none;position:relative}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:1.4rem;color:var(--rust)}
+    details[open] summary::after{content:"\2013"}
+    details p{margin:0;padding:0 18px 16px}
+    .quote{font-family:Bitter,serif;font-size:1.3rem;max-width:40ch;margin:0 auto;text-align:center;color:var(--slate)}
+    .quote cite{display:block;font-family:Karla,sans-serif;font-size:.95rem;font-style:normal;color:#7a7266;margin-top:10px}
+    @media (max-width:720px){
+      .steps{grid-template-columns:1fr}
+      .hero{padding:56px 0}
+      .hero .btn.ghost{margin:12px 0 0}
+      section{padding:44px 0}
+    }
+  </style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html">Pell's <span>Edge</span> Works</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="mainnav" aria-label="Open menu">&#9776;</button>
+    <nav id="mainnav">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="index.html#prices">Prices</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="cta">Drop-off &amp; Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <span class="badge">Open again after the holiday &mdash; Tue, Dec 1</span>
+      <h1>Dull knives? Bring them by the shop.</h1>
+      <p>I sharpen kitchen knives, scissors, chisels and garden tools by hand on water stones, the slow way. Drop off on Tuesday, pick up by Friday, cut tomatoes like they owe you money.</p>
+      <a class="btn" href="contact.html">Book a drop-off</a>
+      <a class="btn ghost" href="#prices">See prices</a>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2>Three steps, no fuss</h2>
+      <div class="steps">
+        <div><b>1</b><h3>Drop off</h3><p>Wrap blades in a towel or newspaper and leave them at the counter, or in the lock box out front after hours.</p></div>
+        <div><b>2</b><h3>I sharpen</h3><p>Chips get ground out, edges get set and honed, and every blade is tested on paper before it leaves.</p></div>
+        <div><b>3</b><h3>Pick up</h3><p>You get a text when they're ready. Most orders turn around in 3 days, sooner if you ask nicely.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="prices">
+    <div class="wrap">
+      <p class="eyebrow">Prices</p>
+      <h2>Simple, per-item pricing</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Kitchen knife</h3>
+          <div class="price">$8 <small>/ blade</small></div>
+          <ul><li>Up to 10&Prime; blades</li><li>Paring, chef, santoku, utility</li><li>Light chip repair included</li></ul>
+          <a class="btn ghost" href="contact.html">Drop one off</a>
+        </div>
+        <div class="card pop">
+          <h3>The Drawer Deal</h3>
+          <div class="price">$45 <small>/ up to 7</small></div>
+          <ul><li>Any mix of kitchen knives</li><li>Free bread knife touch-up</li><li>Blade guards on request</li></ul>
+          <a class="btn" href="contact.html">Book the deal</a>
+        </div>
+        <div class="card">
+          <h3>Scissors &amp; shears</h3>
+          <div class="price">$10 <small>/ pair</small></div>
+          <ul><li>Fabric, kitchen, hair shears</li><li>Tension adjusted</li><li>Pinking shears $14</li></ul>
+          <a class="btn ghost" href="contact.html">Drop a pair off</a>
+        </div>
+        <div class="card">
+          <h3>Garden &amp; shop tools</h3>
+          <div class="price">$12 <small>and up</small></div>
+          <ul><li>Pruners, loppers, hoes, axes</li><li>Chisels &amp; plane irons</li><li>Mower blades $15</li></ul>
+          <a class="btn ghost" href="contact.html">Ask about a tool</a>
+        </div>
+      </div>
+      <p class="note">Serrated knives are $10. Badly broken tips are quoted at the counter. Cash, card and Venmo are all fine.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <blockquote class="quote" style="margin:0 auto">&ldquo;My 20-year-old chef's knife came back sharper than the day I bought it. Slightly terrifying, honestly.&rdquo;<cite>&mdash; Denise R., Harlow Creek</cite></blockquote>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap faq">
+      <p class="eyebrow">Questions</p>
+      <h2>Things people usually ask</h2>
+      <details>
+        <summary>Do you sharpen ceramic knives?</summary>
+        <p>Not right now. Ceramic needs diamond wheels I don't have yet. I'm saving up, so check back in the spring.</p>
+      </details>
+      <details>
+        <summary>Will sharpening wear my knives down?</summary>
+        <p>A little metal comes off every time, that's how sharpening works. Done by hand on stones it's very little, and a good knife will take hundreds of sharpenings before it notices.</p>
+      </details>
+      <details>
+        <summary>Can I wait while you do it?</summary>
+        <p>For one or two knives on a quiet Saturday morning, usually yes. Grab a coffee at Lumen next door and I'll wave you over in about 20 minutes.</p>
+      </details>
+      <details>
+        <summary>Do you pick up from restaurants?</summary>
+        <p>Yes, for kitchens within about 10 miles of Harlow Creek I do a weekly swap route on Mondays. Send me a note from the <a href="contact.html">contact page</a> and we'll work out a rotation.</p>
+      </details>
+      <details>
+        <summary>How often should knives be sharpened?</summary>
+        <p>For a home cook, every 6 to 12 months is plenty if you hone between times. If tomatoes squish instead of slice, it's time.</p>
+      </details>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <p><strong style="color:#fff">Pell's Edge Works</strong></p>
+      <p>14 Mill Row, Harlow Creek</p>
+      <p>Tue&ndash;Fri 10&ndash;6 &middot; Sat 9&ndash;1</p>
+    </div>
+    <div>
+      <p><a href="tel:+15550148822">(555) 014-8822</a></p>
+      <p><a href="mailto:hello@pellsedge.example">hello@pellsedge.example</a></p>
+      <p>&copy; 2026 Pell's Edge Works. Sharpened by hand, mostly.</p>
+    </div>
+  </div>
+</footer>
+<script>
+  var b=document.querySelector('.menu-btn'),n=document.getElementById('mainnav');
+  b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.innerHTML=o?'&times;':'&#9776;';b.setAttribute('aria-label',o?'Close menu':'Open menu');});
+  n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){if(n.classList.contains('open'))b.click();});});
+</script>
+</body>
+</html>

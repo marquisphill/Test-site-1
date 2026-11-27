@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact &amp; Drop-off | Pell's Edge Works</title>
+  <meta name="description" content="Hours, directions and a form to book a knife sharpening drop-off.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#22262b;--slate:#38424c;--rust:#c25a2c;--rust-dk:#9c4520;--paper:#f6f1e7;--card:#fffdf8;--line:#ddd3c1}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Karla,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper)}
+    h1,h2,h3{font-family:Bitter,Georgia,serif;line-height:1.2;margin:0 0 .5em}
+    a{color:var(--rust-dk)}
+    img{max-width:100%}
+    .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+    header.top{background:var(--slate);color:#fff;position:sticky;top:0;z-index:10}
+    header.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;flex-wrap:wrap}
+    .logo{font-family:Bitter,serif;font-weight:700;font-size:1.3rem;color:#fff;text-decoration:none;letter-spacing:.3px}
+    .logo span{color:#f0a37c}
+    .menu-btn{display:none;background:none;border:2px solid #ffffff55;color:#fff;font-size:1.4rem;line-height:1;padding:6px 11px;border-radius:6px;cursor:pointer}
+    nav ul{list-style:none;margin:0;padding:0;display:flex;gap:6px}
+    nav a{color:#e9e4da;text-decoration:none;padding:8px 14px;border-radius:5px;display:block;font-weight:600}
+    nav a:hover,nav a[aria-current]{background:#ffffff1a;color:#fff}
+    nav a.cta{background:var(--rust);color:#fff}
+    nav a.cta:hover{background:var(--rust-dk)}
+    @media (max-width:720px){
+      .menu-btn{display:block}
+      nav{width:100%;display:none;padding:0 0 14px}
+      nav.open{display:block}
+      nav ul{flex-direction:column;gap:2px}
+      nav a{padding:12px 10px;border-top:1px solid #ffffff1f;border-radius:0}
+      nav a.cta{border-radius:5px;margin-top:8px;text-align:center}
+    }
+    .btn{display:inline-block;background:var(--rust);color:#fff;text-decoration:none;padding:12px 22px;border-radius:6px;font-weight:600;border:0;font-size:1rem;cursor:pointer;font-family:inherit}
+    .btn:hover{background:var(--rust-dk)}
+    .btn.ghost{background:transparent;border:2px solid currentColor;color:var(--slate)}
+    section{padding:56px 0}
+    .eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.78rem;font-weight:600;color:var(--rust-dk);margin:0 0 6px}
+    footer{background:var(--ink);color:#b9b4ab;font-size:.92rem;padding:34px 0}
+    footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+    footer a{color:#e9e4da}
+    footer p{margin:.2em 0}
+    .page-head{background:var(--slate);color:#fff;padding:54px 0 44px;border-top:1px solid #ffffff14}
+    .page-head h1{font-size:clamp(1.9rem,4.5vw,2.6rem)}
+    .page-head p{color:#ddd6ca;margin:0;max-width:55ch}
+    .grid{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:start}
+    form{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:28px}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    label{display:block;font-weight:600;font-size:.95rem;margin-bottom:6px}
+    label .opt{font-weight:400;color:#8a8276;font-size:.85rem}
+    input,select,textarea{width:100%;font:inherit;font-size:1rem;padding:11px 12px;border:1px solid #cbbfa9;border-radius:6px;background:#fff;color:var(--ink)}
+    input:focus,select:focus,textarea:focus{outline:2px solid var(--rust);outline-offset:1px;border-color:var(--rust)}
+    .field{margin-bottom:18px}
+    textarea{min-height:130px;resize:vertical}
+    .checks{display:flex;flex-wrap:wrap;gap:8px 18px}
+    .checks label{font-weight:400;display:flex;align-items:center;gap:6px;margin:0}
+    .checks input{width:auto}
+    .thanks{display:none;background:#e7f1e3;border:1px solid #b7d3ac;color:#2f5a22;padding:14px 16px;border-radius:6px;margin-top:16px}
+    aside .box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;margin-bottom:20px}
+    aside h3{font-size:1.15rem}
+    table{width:100%;border-collapse:collapse;font-size:.95rem}
+    td{padding:6px 0;border-bottom:1px dashed var(--line)}
+    td:last-child{text-align:right}
+    tr.closed td{color:#9a9184}
+    .map{background:#dfe4e1;border-radius:8px;height:170px;position:relative;overflow:hidden;border:1px solid #c8cfca}
+    .map::before{content:"";position:absolute;left:0;right:0;top:55%;height:14px;background:#fff}
+    .map::after{content:"";position:absolute;top:0;bottom:0;left:38%;width:10px;background:#fff}
+    .pin{position:absolute;left:44%;top:30%;background:var(--rust);color:#fff;font-size:.8rem;font-weight:600;padding:4px 9px;border-radius:4px;z-index:1}
+    @media (max-width:820px){.grid{grid-template-columns:1fr}}
+    @media (max-width:560px){.row{grid-template-columns:1fr;gap:0}form{padding:20px}section{padding:40px 0}}
+  </style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html">Pell's <span>Edge</span> Works</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="mainnav" aria-label="Open menu">&#9776;</button>
+    <nav id="mainnav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#prices">Prices</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="cta" aria-current="page">Drop-off &amp; Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="page-head">
+    <div class="wrap">
+      <p class="eyebrow" style="color:#f0a37c">Contact</p>
+      <h1>Book a drop-off or just say hi</h1>
+      <p>Fill this in and I'll text or email back within a day. You can also just walk in, no appointment needed for a few knives.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap grid">
+      <form id="contactForm" action="#" method="post">
+        <div class="row">
+          <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="phone">Phone <span class="opt">(for the pickup text)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+        </div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field">
+          <label>What are you bringing?</label>
+          <div class="checks">
+            <label><input type="checkbox" name="items" value="kitchen"> Kitchen knives</label>
+            <label><input type="checkbox" name="items" value="scissors"> Scissors</label>
+            <label><input type="checkbox" name="items" value="garden"> Garden tools</label>
+            <label><input type="checkbox" name="items" value="woodworking"> Chisels / plane irons</label>
+          </div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="count">Roughly how many?</label>
+            <select id="count" name="count"><option>1&ndash;2</option><option selected>3&ndash;7</option><option>8&ndash;15</option><option>More than 15</option></select></div>
+          <div class="field"><label for="day">Drop-off day</label>
+            <select id="day" name="day"><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option>Not sure yet</option></select></div>
+        </div>
+        <div class="field"><label for="msg">Anything I should know? <span class="opt">(optional)</span></label><textarea id="msg" name="message" placeholder="Chipped tip on the chef's knife, grandma's scissors, that kind of thing."></textarea></div>
+        <button class="btn" type="submit">Send it over</button>
+        <div class="thanks" id="thanks" role="status">Thanks! Got it. I'll be in touch within a day. &mdash; Owen</div>
+      </form>
+
+      <aside>
+        <div class="box">
+          <h3>Shop hours</h3>
+          <table>
+            <tr class="closed"><td>Sun &amp; Mon</td><td>Closed</td></tr>
+            <tr><td>Tue &ndash; Fri</td><td>10am &ndash; 6pm</td></tr>
+            <tr><td>Saturday</td><td>9am &ndash; 1pm</td></tr>
+          </table>
+          <p style="font-size:.9rem;color:#6b645a;margin:12px 0 0">After hours? Use the green lock box by the door. Code is on the back of your receipt.</p>
+        </div>
+        <div class="box">
+          <h3>Find us</h3>
+          <div class="map"><span class="pin">&#9679; Pell's</span></div>
+          <p style="margin:12px 0 4px">14 Mill Row, Harlow Creek<br>Next to Lumen Coffee, park on Tanner St.</p>
+          <p style="margin:0"><a href="tel:+15550148822">(555) 014-8822</a></p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <p><strong style="color:#fff">Pell's Edge Works</strong></p>
+      <p>14 Mill Row, Harlow Creek</p>
+      <p>Tue&ndash;Fri 10&ndash;6 &middot; Sat 9&ndash;1</p>
+    </div>
+    <div>
+      <p><a href="tel:+15550148822">(555) 014-8822</a></p>
+      <p><a href="mailto:hello@pellsedge.example">hello@pellsedge.example</a></p>
+      <p>&copy; 2026 Pell's Edge Works. Sharpened by hand, mostly.</p>
+    </div>
+  </div>
+</footer>
+<script>
+  var b=document.querySelector('.menu-btn'),n=document.getElementById('mainnav');
+  b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.innerHTML=o?'&times;':'&#9776;';b.setAttribute('aria-label',o?'Close menu':'Open menu');});
+  n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){if(n.classList.contains('open'))b.click();});});
+</script>
+<script>
+  document.getElementById('contactForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('thanks').style.display='block';this.reset();});
+</script>
+</body>
+</html>

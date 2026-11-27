@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Pell's Edge Works</title>
+  <meta name="description" content="Who's behind the stones at Pell's Edge Works in Harlow Creek.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#22262b;--slate:#38424c;--rust:#c25a2c;--rust-dk:#9c4520;--paper:#f6f1e7;--card:#fffdf8;--line:#ddd3c1}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Karla,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper)}
+    h1,h2,h3{font-family:Bitter,Georgia,serif;line-height:1.2;margin:0 0 .5em}
+    a{color:var(--rust-dk)}
+    img{max-width:100%}
+    .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+    header.top{background:var(--slate);color:#fff;position:sticky;top:0;z-index:10}
+    header.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;flex-wrap:wrap}
+    .logo{font-family:Bitter,serif;font-weight:700;font-size:1.3rem;color:#fff;text-decoration:none;letter-spacing:.3px}
+    .logo span{color:#f0a37c}
+    .menu-btn{display:none;background:none;border:2px solid #ffffff55;color:#fff;font-size:1.4rem;line-height:1;padding:6px 11px;border-radius:6px;cursor:pointer}
+    nav ul{list-style:none;margin:0;padding:0;display:flex;gap:6px}
+    nav a{color:#e9e4da;text-decoration:none;padding:8px 14px;border-radius:5px;display:block;font-weight:600}
+    nav a:hover,nav a[aria-current]{background:#ffffff1a;color:#fff}
+    nav a.cta{background:var(--rust);color:#fff}
+    nav a.cta:hover{background:var(--rust-dk)}
+    @media (max-width:720px){
+      .menu-btn{display:block}
+      nav{width:100%;display:none;padding:0 0 14px}
+      nav.open{display:block}
+      nav ul{flex-direction:column;gap:2px}
+      nav a{padding:12px 10px;border-top:1px solid #ffffff1f;border-radius:0}
+      nav a.cta{border-radius:5px;margin-top:8px;text-align:center}
+    }
+    .btn{display:inline-block;background:var(--rust);color:#fff;text-decoration:none;padding:12px 22px;border-radius:6px;font-weight:600;border:0;font-size:1rem;cursor:pointer;font-family:inherit}
+    .btn:hover{background:var(--rust-dk)}
+    .btn.ghost{background:transparent;border:2px solid currentColor;color:var(--slate)}
+    section{padding:56px 0}
+    .eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.78rem;font-weight:600;color:var(--rust-dk);margin:0 0 6px}
+    footer{background:var(--ink);color:#b9b4ab;font-size:.92rem;padding:34px 0}
+    footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+    footer a{color:#e9e4da}
+    footer p{margin:.2em 0}
+    .page-head{background:var(--slate);color:#fff;padding:60px 0 50px;border-top:1px solid #ffffff14}
+    .page-head h1{font-size:clamp(1.9rem,4.5vw,2.8rem)}
+    .page-head p{color:#ddd6ca;max-width:55ch;margin:0}
+    .split{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:start}
+    .split p{margin-top:0}
+    .photo{background:repeating-linear-gradient(45deg,#e4d9c6 0 12px,#ece3d3 12px 24px);border-radius:10px;aspect-ratio:4/5;display:flex;align-items:flex-end;padding:16px;color:#6b645a;font-size:.9rem;border:1px solid var(--line)}
+    .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:10px}
+    .fact{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px;text-align:center}
+    .fact strong{display:block;font-family:Bitter,serif;font-size:1.9rem;color:var(--rust)}
+    .timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line)}
+    .timeline li{padding:0 0 22px 22px;position:relative}
+    .timeline li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--rust)}
+    .timeline b{font-family:Bitter,serif}
+    .bar{background:#efe7d8;border-top:1px solid var(--line);text-align:center}
+    @media (max-width:720px){
+      .split{grid-template-columns:1fr;gap:28px}
+      .photo{aspect-ratio:16/10}
+      .facts{grid-template-columns:repeat(2,1fr)}
+      section{padding:44px 0}
+    }
+  </style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html">Pell's <span>Edge</span> Works</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="mainnav" aria-label="Open menu">&#9776;</button>
+    <nav id="mainnav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#prices">Prices</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="contact.html" class="cta">Drop-off &amp; Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="page-head">
+    <div class="wrap">
+      <p class="eyebrow" style="color:#f0a37c">About the shop</p>
+      <h1>One guy, a bench and a lot of stones</h1>
+      <p>Pell's Edge Works started in a garage and moved to Mill Row in 2021. It's still mostly one person.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap split">
+      <div>
+        <h2>Hi, I'm Owen Pell.</h2>
+        <p>I spent eleven years cooking on the line, and in every kitchen I worked in I ended up being the person everyone handed their knives to. Eventually a regular asked if I'd do her whole block for twenty bucks, and then her neighbor asked, and then the neighbor's book club.</p>
+        <p>When my back told me to get off the line, I bought a proper set of Japanese water stones, an old grinding wheel for the garden stuff, and a lease on a tiny storefront that used to be a watch repair shop. The old counter is still here.</p>
+        <p>I don't use belt machines on kitchen knives. They're fast, but they heat the steel and eat the blade. Everything here is done by hand, checked under a loupe, and tested on newsprint before it goes back in your drawer.</p>
+        <p><a class="btn" href="contact.html">Bring your knives in</a></p>
+      </div>
+      <div class="photo">[ photo: the bench, the stones, a very patient shop cat ]</div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="facts">
+        <div class="fact"><strong>9,400+</strong>blades sharpened</div>
+        <div class="fact"><strong>3 days</strong>usual turnaround</div>
+        <div class="fact"><strong>14</strong>restaurant kitchens</div>
+        <div class="fact"><strong>1</strong>shop cat (Burr)</div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap" style="max-width:720px">
+      <h2>How we got here</h2>
+      <ul class="timeline">
+        <li><b>2013</b> &mdash; First line cook job. First time someone hands me a knife and says &ldquo;can you fix this?&rdquo;</li>
+        <li><b>2019</b> &mdash; Weekend sharpening out of the garage, mostly for friends and the farmers market crowd.</li>
+        <li><b>2021</b> &mdash; Signed the lease on 14 Mill Row. Burr the cat shows up the same week and never leaves.</li>
+        <li><b>2024</b> &mdash; Started the Monday restaurant route. Added garden tools after too many people asked.</li>
+        <li><b>Now</b> &mdash; Still sharpening every blade myself, with my niece Tasha running the counter on Saturdays.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="bar">
+    <div class="wrap">
+      <h2>Got a drawer full of dull knives?</h2>
+      <p>Most folks do. Drop them off any day the shop is open.</p>
+      <a class="btn" href="contact.html">Plan a drop-off</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <p><strong style="color:#fff">Pell's Edge Works</strong></p>
+      <p>14 Mill Row, Harlow Creek</p>
+      <p>Tue&ndash;Fri 10&ndash;6 &middot; Sat 9&ndash;1</p>
+    </div>
+    <div>
+      <p><a href="tel:+15550148822">(555) 014-8822</a></p>
+      <p><a href="mailto:hello@pellsedge.example">hello@pellsedge.example</a></p>
+      <p>&copy; 2026 Pell's Edge Works. Sharpened by hand, mostly.</p>
+    </div>
+  </div>
+</footer>
+<script>
+  var b=document.querySelector('.menu-btn'),n=document.getElementById('mainnav');
+  b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.innerHTML=o?'&times;':'&#9776;';b.setAttribute('aria-label',o?'Close menu':'Open menu');});
+  n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){if(n.classList.contains('open'))b.click();});});
+</script>
+</body>
+</html>
