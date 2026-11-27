@@ -63,6 +63,8 @@
       section{padding:44px 0}
     }
   </style>
+  <link rel="stylesheet" href="https://marquisphill.github.io/Pano/latest/pano.css">
+  <link rel="stylesheet" href="pano/colors.css">
 </head>
 <body>
 <header class="top">
@@ -152,5 +154,7 @@
   b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.innerHTML=o?'&times;':'&#9776;';b.setAttribute('aria-label',o?'Close menu':'Open menu');});
   n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){if(n.classList.contains('open'))b.click();});});
 </script>
+<script src="https://marquisphill.github.io/Pano/latest/pano.js"></script>
+<script src="pano/setup.js"></script>
 </body>
 </html>

@@ -1,0 +1,31 @@
+/* Paño: blue fur and a dark, readable speech bubble. */
+
+:root {
+  /* Paño's appearance */
+  --pano-fur: #3f8cff;
+  --pano-leg: #3271cc;
+  --pano-paw: #2f6ac2;
+  --pano-eyes: #07100b;
+  --pano-mouth: #102b50;
+  --pano-tongue: #ff8a8c;
+
+  /* Speech bubble */
+  --pano-bubble: #101b2b;
+  --pano-line: #347bd4;
+  --pano-ink: #e8f2ff;
+  --pano-name: #8dbbff;
+  --pano-soft: #a4b8d2;
+  --pano-step: #a4b8d2;
+
+  /* Buttons and highlighting */
+  --pano-accent: #65a5ff;
+  --pano-accent-ink: #07182e;
+  --pano-ring: #65a5ff;
+  --pano-glow: rgba(101, 165, 255, 0.55);
+  --pano-glow-0: rgba(101, 165, 255, 0);
+
+  --pano-btn: #1b2b42;
+  --pano-btn-line: #304866;
+  --pano-btn-hover: #263c59;
+  --pano-close: #a4b8d2;
+}

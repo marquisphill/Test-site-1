@@ -76,6 +76,8 @@
       section{padding:44px 0}
     }
   </style>
+  <link rel="stylesheet" href="https://marquisphill.github.io/Pano/latest/pano.css">
+  <link rel="stylesheet" href="pano/colors.css">
 </head>
 <body>
 <header class="top">
@@ -109,7 +111,7 @@
       <h2>Three steps, no fuss</h2>
       <div class="steps">
         <div><b>1</b><h3>Drop off</h3><p>Wrap blades in a towel or newspaper and leave them at the counter, or in the lock box out front after hours.</p></div>
-        <div><b>2</b><h3>I sharpen</h3><p>Chips get ground out, edges get set and honed, and every blade is tested on paper before it leaves.</p></div>
+        <div><b>2</b><h3>I sharpen</h3><p><span id="process-chips">Chips get ground out</span>, <span id="process-edge">edges get set and honed</span>, and <span id="process-paper">every blade is tested on paper before it leaves</span>.</p></div>
         <div><b>3</b><h3>Pick up</h3><p>You get a text when they're ready. Most orders turn around in 3 days, sooner if you ask nicely.</p></div>
       </div>
     </div>
@@ -118,8 +120,8 @@
   <section id="prices">
     <div class="wrap">
       <p class="eyebrow">Prices</p>
-      <h2>Simple, per-item pricing</h2>
-      <div class="cards">
+      <h2 id="prices-title">Simple, per-item pricing</h2>
+      <div class="cards" id="service-catalog">
         <div class="card">
           <h3>Kitchen knife</h3>
           <div class="price">$8 <small>/ blade</small></div>
@@ -201,5 +203,7 @@
   b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.innerHTML=o?'&times;':'&#9776;';b.setAttribute('aria-label',o?'Close menu':'Open menu');});
   n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){if(n.classList.contains('open'))b.click();});});
 </script>
+<script src="https://marquisphill.github.io/Pano/latest/pano.js"></script>
+<script src="pano/setup.js"></script>
 </body>
 </html>

@@ -1,0 +1,76 @@
+{
+  "_about": "Paño's brain for Pell's Edge Works test site.",
+  "extends": "base",
+  "lines": {
+    "name": "Paño",
+    "hello": "Hi, I'm Paño! I can show you how drop-offs work, what the shop sharpens, and how your blades get their edge. Where shall we start?",
+    "menu": {
+      "ask": "What would you like to explore?",
+      "after_tour": "That's the tour! Want to see something else?",
+      "bye": "All right! I'll be here if you need a paw."
+    }
+  },
+  "tours": {
+    "dropoff": {
+      "label": "How do I book a drop-off?",
+      "name": "Drop-off",
+      "pages": ["../contact.html"],
+      "steps": [
+        {
+          "say": "First, choose what you're bringing in. You can select more than one type of item.",
+          "target": { "css": "#items-field" },
+          "next": "Next"
+        },
+        {
+          "say": "Choose the day you'd like to drop everything off. If you're not sure, there's an option for that too.",
+          "target": { "css": "#day" },
+          "next": "Next"
+        },
+        {
+          "say": "Add your name and email, then press <b>Send it over</b>. Owen will get back to you within a day.",
+          "target": { "css": "#send-request" },
+          "next": "Got it"
+        }
+      ]
+    },
+    "services": {
+      "label": "What does the shop sharpen?",
+      "name": "Services and prices",
+      "pages": ["../index.html"],
+      "steps": [
+        {
+          "say": "Here's the shop's per-item pricing. Each option explains what's included.",
+          "target": { "css": "#prices-title" },
+          "next": "Next"
+        },
+        {
+          "say": "Browse the options here: kitchen knives, the Drawer Deal, scissors and shears, plus garden and shop tools. The cards show the prices and details.",
+          "target": { "css": "#service-catalog" },
+          "next": "Got it"
+        }
+      ]
+    },
+    "sharpening": {
+      "label": "How are my knives sharpened?",
+      "name": "The sharpening process",
+      "pages": ["../index.html"],
+      "steps": [
+        {
+          "say": "First, any chips are ground out of the blade.",
+          "target": { "css": "#process-chips" },
+          "next": "Next"
+        },
+        {
+          "say": "Then the edge is set and honed by hand.",
+          "target": { "css": "#process-edge" },
+          "next": "Next"
+        },
+        {
+          "say": "Finally, every blade is tested on paper before it leaves the shop.",
+          "target": { "css": "#process-paper" },
+          "next": "Got it"
+        }
+      ]
+    }
+  }
+}
